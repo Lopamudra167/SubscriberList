@@ -48,8 +48,7 @@ function Subscriber() {
         </form>
       ) : (
         <p className="thankyou">
-          ✅ Thanks for subscribing <b>{formData.name}</b> with{" "}
-          <b>{formData.email}</b>! You’re now part of our subscriber list 🎉
+          ✅ Thanks for subscribing <b>{formData.name}</b>! You’re now part of our subscriber list 🎉
         </p>
       )}
     </div>
